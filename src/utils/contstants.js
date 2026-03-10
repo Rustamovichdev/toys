@@ -1,0 +1,35 @@
+export const data = {
+    title: "Bolalar uchun yumshoq o'yinchog'i, Lilo va Stitch sovg'a uchun, moviy va pushti ranglar",
+    price: 500000,
+    discount: 45,
+    img: "https://img.joomcdn.net/5ecf564b03c4f35dbfdd7cd11fe9d2911cfcf1f8_original.jpeg",
+    types: [
+        {
+            id: 1,
+            title: "Bolalar uchun yumshoq o'yinchog'i, Lilo va Stitch sovg'a uchun, moviy va pushti ranglar",
+            color: "Moviy",
+            img: "https://img-edg.joomcdn.net/3d49555f73a8a1e10e044ae981290875b68503e3_1024_1024.jpeg",
+            price: 450000,
+            discount: 35,
+            count: 12,
+        },
+        {
+            id: 2,
+            title: "Bolalar uchun yumshoq o'yinchog'i, Lilo va Stitch sovg'a uchun, moviy va pushti ranglar-2",
+            color: "Pushti",
+            img: "https://avatars.mds.yandex.net/get-mpic/16393418/2a0000019afd18f916011bbdcbcdd4b2f866/orig",
+            price: 350000,
+            discount: 25,
+            count: 7,
+        },
+        {
+            id: 3,
+            title: "Bolalar uchun yumshoq o'yinchog'i, Lilo va Stitch sovg'a uchun, moviy va pushti ranglar-3",
+            color: "Purple",
+            img: "https://sc04.alicdn.com/kf/H8f30680e2e214a109ee4bd36430d4c5bg/New-Arrival-Purple-Stitch-Crashes-Plush-Toys-Movie-Star-Baby-Stich-Stuffed-Animal-Doll-for-Best-Friend.jpg",
+            price: 650000,
+            discount: 15,
+            count: 19,
+        },
+    ],
+};
